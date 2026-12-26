@@ -1,0 +1,17 @@
+{
+  "network": "testnet",
+  "merchant": "GDSEJTKMTNKR5RYVTAXG7E4SI24IPRS4PJFC44Z35NNQUTOEGBTGHK5N",
+  "customer": "GBUABXM7NTS4UQ7J46T3BPVPDZMWBNLTPUFCDB57W4NTCPB6LMKJW2RS",
+  "invoice_id": "KASIR-20261226-01",
+  "amount_xlm": "1.5",
+  "sep7_link": "web+stellar:pay?destination=GDSEJTKMTNKR5RYVTAXG7E4SI24IPRS4PJFC44Z35NNQUTOEGBTGHK5N&amount=1.5&memo=KASIR-20261226-01&memo_type=MEMO_TEXT&msg=KasirLink+testnet+demo",
+  "tx_hash": "3148fd059091c77b37a8dfc8e9acb797048868314f319e548d70a5d9cc85a8dc",
+  "ledger": 6456081,
+  "verify": {
+    "paid": true,
+    "tx_hash": "3148fd059091c77b37a8dfc8e9acb797048868314f319e548d70a5d9cc85a8dc",
+    "amount": "1.5000000",
+    "from": "GBUABXM7NTS4UQ7J46T3BPVPDZMWBNLTPUFCDB57W4NTCPB6LMKJW2RS",
+    "ledger": 6456081
+  }
+}
